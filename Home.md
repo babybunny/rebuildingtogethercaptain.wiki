@@ -9,3 +9,20 @@ example [issue 223](https://github.com/babybunny/rebuildingtogethercaptain/issue
 https://console.developers.google.com/datastore/entities/query?project=rebuildingtogethercaptain-hrd&ns=&kind=StaffPosition&queryType=kind
 
 3) Create Entity
+
+under Properties
+add position_name
+A string Indexed
+
+2015 Outreach Coordinator
+
+add hourly_rate
+A floating point number Not Indexed
+
+15.00
+
+add mileage_rate
+A floating point number Not Indexed
+
+0.575
+ @babybunny
