@@ -1,5 +1,7 @@
 Welcome to the rebuildingtogethercaptain wiki!
-``
+
+## Editing StaffPosition data manually
+
 To add new staff position:
 example [issue 223](https://github.com/babybunny/rebuildingtogethercaptain/issues/223)
 
