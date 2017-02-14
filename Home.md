@@ -40,7 +40,7 @@ You're creating space-separated pairs of date and rate, to support
 rates that change over time. The scheme here is to list the effective date of rate changes,        
 along with the new rate.  The date must be in YYYY-MM-DD format and the rate is a number.
 
-To assist in converting from the old style where there is a single hourly_rate, if the activity date is before any value in hourly_rate_after_date then the old hourly_rate is used. 
+To assist in converting from the old style where there is a single hourly_rate, if the activity date is before any value in hourly_rate_after_date then the old hourly_rate is used.  Similar for mileage_rate.
 
 Add mileage_rate_after_date, similarly.
 
