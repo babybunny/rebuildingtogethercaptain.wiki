@@ -2,11 +2,11 @@ We do this annually for NRD and can do it for other programs as well.
 
 ## Create spreadsheet with data
 
-Make a Google Sheet like [this one from 2017](https://docs.google.com/spreadsheets/d/1TdLchjV8R3W854PaMzZxUCg8e1nFWbOeNwLeHV27MEE/edit#gid=1639560618).  Cari has a way to export it from Salesforce (Cari to edit this page and provide details here).
+Make a Google Sheet like [this one from 2017](https://docs.google.com/spreadsheets/d/1TdLchjV8R3W854PaMzZxUCg8e1nFWbOeNwLeHV27MEE/edit#gid=1639560618).  Cari has a way to export it from Salesforce using a report entitled "ROOMS Site Info."  That report needs to be exported from Salesforce, then cleaned a bit first by transferring all the Organization name info to the same column as the Applicant Name info, and putting the Applicant name for the organization in parenthesis --> (Contact: ______).  
 
 It's important that the column headings have the same values - a program will look for these later.  The order of the columns is not important. 
 
-Remember to add the Announcement columns. 
+Remember to add two more field columns - "Announcement Subject" & "Announcement Body" - and the desired text for those fields. 
 
 ## Download data from the spreadsheet
 
