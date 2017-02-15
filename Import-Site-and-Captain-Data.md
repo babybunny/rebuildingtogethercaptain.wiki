@@ -62,7 +62,7 @@ You may have to fiddle with the PYTHONPATH environment variable or do something 
 s~rebuildingtogethercaptain-hrd> import sys; sys.path.append('.')
 ```
 
-Use the functions `import_sites` and `import_captains` to perform the import.  Point them at the location of the CSV files.
+Use the functions `import_sites` and `import_captains` to perform the import.  Point them at the location of the CSV files.  Do `import_sites` first because the Captain data has links to the Sites.
 
 ```
 s~rebuildingtogethercaptain-hrd> import_csv.import_sites("../ROOMS_NRD2017_Sites.csv")
@@ -77,4 +77,5 @@ s~rebuildingtogethercaptain-hrd> reload(import_csv)
 <module 'import_csv' from '/Users/babybunny/rebuildingtogethercaptain-hrd/default/import_csv.py'>
 ```
 
+It's safe to run the imports multiple times because they will skip over records that have already been imported.
 
