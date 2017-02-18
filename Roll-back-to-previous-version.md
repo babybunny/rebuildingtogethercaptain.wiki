@@ -18,6 +18,6 @@ and you can test version `issue246` at
 
 `http://issue246.rebuildingtogethercaptain.appspot.com/room/staff_home`
 
-Try to reproduce the bug in a few recent versions if necessary. Once you've found a version that doesn't have the bug, migrate traffic to it. Check the corresponding box on the left and click `Migrate Traffic` on the top.
+Try to reproduce the bug in a few recent versions if necessary. Once you've found a version that doesn't have the bug, migrate traffic to it. Check the corresponding box on the left and click `Migrate Traffic` on the top. After a few moments it will become the serving version.
 
 Keep in mind the rolling back to a previous version might bring back other bugs that were recently fixed. We have a convention of naming our versions after the issues that were solved, so you can also look at the [issues page](https://github.com/babybunny/rebuildingtogethercaptain/issues) to get a sense of what was going on with each version. Be aware that issue numbers don't necessarily reflect the order that the issues were solved or the order that the versions were deployed.
