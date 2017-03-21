@@ -17,14 +17,13 @@ try curl
 
 ## use API Explorer
 
-Visit the page http://localhost:8080/_ah/api/explorer
+    $ /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=/tmp/foo --allow-running-insecure-content http://localhost:8080/_ah/api/explorer
 
-redirects me to 
-https://apis-explorer.appspot.com/apis-explorer/?base=http%3A%2F%2Flocalhost%3A8080%2F_ah%2Fapi#p/
-with a mixed-content warning and banner
 
-Run an unsafe browser that will trust the origin
+## also see 
 
-This hint comes from the [Endpoints FAQ](https://developers.google.com/explorer-help/#hitting_local_api)
+https://cloud.google.com/appengine/docs/standard/python/endpoints/test_deploy#running_and_testing_api_backends_locally
 
-    $ /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=test --unsafely-treat-insecure-origin-as-secure=http://localhost:8080
+https://cloud.google.com/appengine/docs/standard/python/endpoints/consume_js#testing_a_javascript_client_against_a_local_development_server
+
+https://cloud.google.com/endpoints/docs/frameworks/python/test-deploy
