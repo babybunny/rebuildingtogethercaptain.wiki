@@ -42,6 +42,7 @@ From a terminal on a workstation, run remote_api_shell.py.  This is part of the 
 It should give you a prompt.
 
 ```
+(on Google Cloud Shell the path is /google/google-cloud-sdk/platform/google_appengine/remote_api_shell.py)
 bash-3.2$ ../../google-cloud-sdk/platform/google_appengine/remote_api_shell.py rebuildingtogethercaptain-hrd
 App Engine remote_api shell
 Python 2.7.9 (v2.7.9:648dcafa7e5f, Dec 10 2014, 10:10:46)
