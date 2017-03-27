@@ -37,7 +37,9 @@ The remote_api_shell.py file is in the same directory as `appcfg.py`.  You may b
 
 Run the remote API shell with the port that the API server started on.  In this case it's `46316`.
 
-`/google/google-cloud-sdk/platform/google_appengine/remote_api_shell.py -s localhost:46316`
+```
+/google/google-cloud-sdk/platform/google_appengine/remote_api_shell.py -s localhost:46316
+```
 
 It should give you a prompt like `dev~rebuildingtogethercaptain-hrd>`
 
@@ -56,4 +58,16 @@ Now you should see some data in the result of URL you tried earlier. For example
 
 `https://8080-dot-2229090-dot-devshell.appspot.com/_ah/api/roomApi/v1/program_list`
 
+Returns
+
+```
+{
+ "program": [
+  {
+   "name": "TEST", 
+   "year": "2011"
+  }
+ ]
+}
+```
 
