@@ -10,7 +10,7 @@ This is pretty normal. See docs [Using the Local Development Server](https://clo
 
 Point it `at api.yaml` so it will start the ROOMS API module.
 
-    dev_appserver.py --port=8080 api.yaml
+    dev_appserver.py --clear_datastore=yes --port=8080 api.yaml
 
 It will print a bunch of stuff. Look for the line where it says "API server", you'll need that later. This is referring to App Engine's internal API server, not the ROOMS API module, don't be confused. 
 
@@ -30,7 +30,11 @@ Add the path `_ah/api/roomApi/v1/program_list` to get something like
 
 `https://8080-dot-2229090-dot-devshell.appspot.com/_ah/api/roomApi/v1/program_list`
 
-It should give you an empty response. Not an error, but an empty JSON object like `{}`.
+or 
+
+`http://localhost:8080/_ah/api/roomApi/v1/program_list`
+
+It should give you an empty response because there is not data in there yet. Not an error, but an empty JSON object like `{}`.
 
 
 ## Connect remote API shell
