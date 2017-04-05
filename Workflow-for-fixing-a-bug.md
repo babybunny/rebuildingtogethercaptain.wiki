@@ -58,7 +58,7 @@ Commit every time you have something that looks like progress.
 
     $ git commit -a -m "description of my change"
 
-Deploy using GAE Launcher local app (Use "Control > Clear deployment credentials" if you get a 403 error) or `gcloud app deploy`.  Deploying the master branch doesn't work from gcloud because it's in python2.5 and needs to be upgraded to python2.7. The endpoints branch can be deployed by either method, and can also be tested locally with `dev_appserver.py`.
+Deploy using GAE Launcher local app (Use "Control > Clear deployment credentials" if you get a 403 error) or `gcloud app deploy`.  Deploying the master branch doesn't work from gcloud because it's in python2.5 and needs to be upgraded to python2.7. Using `dev_appserver.py`  with the main branch doesn't work because it requires a bunch of stuff to be installed locally (like Django at least).  The endpoints branch can be deployed by either method, and can also be tested locally with `dev_appserver.py`.
 
 Test at the version-specific URL.  You'll have to edit the "issue216" part to match your issue.  This part matches the version number you put in `app.yaml`.
 https://issue216-dot-rebuildingtogethercaptain-hrd.appspot.com/
