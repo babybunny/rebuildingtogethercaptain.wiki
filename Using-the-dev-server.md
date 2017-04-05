@@ -76,3 +76,24 @@ Returns
 }
 ```
 
+Or try getting the data from the command line:
+
+    $ curl http://localhost:9084/_ah/api/roomApi/v1/program_list
+
+## use API Explorer
+
+    $ /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=/tmp/foo --allow-running-insecure-content http://localhost:9084/_ah/api/explorer
+
+
+## use the local admin server to inspect the datastore
+
+The admin server is at http://localhost:9085/
+
+
+## also see 
+
+https://cloud.google.com/appengine/docs/standard/python/endpoints/test_deploy#running_and_testing_api_backends_locally
+
+https://cloud.google.com/appengine/docs/standard/python/endpoints/consume_js#testing_a_javascript_client_against_a_local_development_server
+
+https://cloud.google.com/endpoints/docs/frameworks/python/test-deploy
