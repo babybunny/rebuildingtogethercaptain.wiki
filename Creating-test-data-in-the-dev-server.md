@@ -1,3 +1,5 @@
+This applies to the endpoints branch.
+
 The dev server runs on a workstation and doesn't have the data from the production app.  So we put some example data into it so we can test changes in dev before we deploy them to production.
  
 This is only documented for the API module, not the main app.  It should work on the main app, too, but I haven't tried it.
