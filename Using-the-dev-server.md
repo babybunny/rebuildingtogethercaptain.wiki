@@ -17,6 +17,10 @@ INFO     2017-04-05 05:19:48,773 admin_server.py:116] Starting admin server at: 
 WARNING  2017-04-05 05:19:48,774 devappserver2.py:836] No default module found. Ignoring.
 ```
 
+Visit the main page at http://localhost:9084/
+
+If you are logged in to your Google Account you should see your email address.
+
 ## Adding test data
 
 The dev server runs on a workstation and doesn't have the data from the production app.  So we put some example data into it so we can test changes in dev before we deploy them to production.
