@@ -1,0 +1,78 @@
+Instructions for using the Google App Engine development server with ROOMS. 
+
+This applies to the endpoints branch.  The master branch doesn't work with `dev_appserver.py` because it relies on python2.5 runtime, which is deprecated.  Which is why we need to re-write the application to python2.7 runtime.
+
+This is pretty normal. See docs [Using the Local Development Server](https://cloud.google.com/appengine/docs/standard/python/tools/using-local-server).  
+
+## Starting the dev server
+
+The command below starts the dev server with an empty datastore on some rarely-used ports.  We use 9084 because it's configured in the API credentials.  If you change it you'll get an `invalid origin` error.
+
+```
+$ dev_appserver.py --clear_datastore=yes --port 9084 --admin_port 9085 --api_port 9086 app.yaml 
+INFO     2017-04-05 05:19:48,685 devappserver2.py:764] Skipping SDK update check.
+INFO     2017-04-05 05:19:48,757 api_server.py:268] Starting API server at: http://localhost:9086
+INFO     2017-04-05 05:19:48,768 dispatcher.py:199] Starting module "website" running at: http://localhost:9084
+INFO     2017-04-05 05:19:48,773 admin_server.py:116] Starting admin server at: http://localhost:9085
+WARNING  2017-04-05 05:19:48,774 devappserver2.py:836] No default module found. Ignoring.
+```
+
+## Adding test data
+
+The dev server runs on a workstation and doesn't have the data from the production app.  So we put some example data into it so we can test changes in dev before we deploy them to production.
+
+###  Try visiting one of the ROOMS API endpoints
+
+If on a workstation, use `http://localhost:9084`.  
+
+If on Cloud Shell, use the web preview feature and it will give you a URL like `https://9084-dot-2229090-dot-devshell.appspot.com/`
+
+Add an API path like `_ah/api/roomApi/v1/program_list` to get something like
+
+`https://9084-dot-2229090-dot-devshell.appspot.com/_ah/api/roomApi/v1/program_list`
+
+or 
+
+`http://localhost:9084/_ah/api/roomApi/v1/program_list`
+
+It should give you an empty response because there is not data in there yet. Not an error, but an empty JSON object like `{}`.
+
+
+### Connect remote API shell
+
+The remote_api_shell.py file is in the same directory as `appcfg.py`.  You may be able to find it with something like `ls $(dirname $(which appcfg.py))`.
+
+```
+/google/google-cloud-sdk/platform/google_appengine/remote_api_shell.py -s localhost:9086
+```
+
+Hit ENTER a couple times to get past the Email: and Password: prompts.  On the dev server you don't need to log in to use the AppEngine API. It should give you a prompt like `dev~rebuildingtogethercaptain-hrd>`
+
+## Create some models
+
+Import the `test_models` module and use its `CreateAll()` method to create some models and put them to the dev server's datastore.
+
+```
+dev~rebuildingtogethercaptain-hrd> import test_models
+dev~rebuildingtogethercaptain-hrd> test_models.CreateAll()
+```
+
+## Try the ROOMS API endpoint again.
+
+Now you should see some data in the result of URL you tried earlier. For example:
+
+`https://9084-dot-2229090-dot-devshell.appspot.com/_ah/api/roomApi/v1/program_list`
+
+Returns
+
+```
+{
+ "program": [
+  {
+   "name": "TEST", 
+   "year": "2011"
+  }
+ ]
+}
+```
+
