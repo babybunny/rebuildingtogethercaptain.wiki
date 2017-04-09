@@ -2,6 +2,12 @@
 
 The original architecture of ROOMS is a Django application running on Google App Engine, with some isolated client-side Javascript features. App Engine is a basically maintenance-free and I've spent only about one hour per year on operations (backups, reading notices), which is fantastic. One of the notices said that the python2.7 runtime is deprecated and will be disabled in May 2017 which leads to a cascading series of required changes to the architecture.
 
+ROOMS itself is working fairly well for RTP, and the workflow is good based on github issue tracking and version control. The data import system is OK. The layout of the datastore could be improved, it's too slow for large lists.
+
+### Future directions
+
+Ultimately we'd like to have ROOMS in use by more chapters of Rebuilding Together. We'd like to be able to support a mobile app, too. We'd like to integrate with systems for inventory management and captain/volunteer management. 
+
 ## Original architecture (September 2009?)
 
 App Engine because it provides a ton of useful stuff for running a low-touch system
@@ -57,9 +63,15 @@ Use gcloud to deploy instead of the old App Engine Launcher.
 
 ### Phase 2 - simplify
 
+Scan for unused features and drop them. I have the feeling that Scoreboard and email updates are not used. Look at logs.
+
 Convert from Django URL routing to webapp2 routes. Convert from Django HTTP handling to webapp2. Convert to jinja2 templates. Drop Django.
 
-### Phase 3 - web application
+### Phase 3 - integrate inventory management
+
+Backend API integrations with inventory management system. 
+
+### Phase 4 - web application
 
 Upgrade interface to make objects editable in-place. Make application more responsive by pushing more functionality to the browser.
 
