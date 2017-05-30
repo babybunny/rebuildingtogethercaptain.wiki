@@ -84,7 +84,9 @@ Or try getting the data from the command line:
 
     $ curl http://localhost:9084/_ah/api/roomApi/v1/program_list
 
-## use API Explorer
+## use API Explorer with dev server on localhost
+
+This is tricky because you have to start up Chrome in a special way that allows it to by pass normal security features.  Close this Chrome when you're done and don't use it for any other sites. 
 
     $ /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --user-data-dir=/tmp/foo --allow-running-insecure-content http://localhost:9084/_ah/api/explorer
 
