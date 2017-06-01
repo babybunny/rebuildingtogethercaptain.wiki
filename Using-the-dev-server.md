@@ -21,6 +21,10 @@ Visit the main page at http://localhost:9084/
 
 If you are logged in to your Google Account you should see your email address.
 
+### Becoming a captain or staff
+
+The ROOMS sign-in mechanism is implemented with OAuth, which works with the browser. The prod server can also talk OAuth to get the identity of the signed-in user.  But the dev server just uses a fake OAuth, so it has a separate idea of who's signed in. You can fake out the dev server by editing app.yaml and setting the `ROOMS_DEV_SIGNIN_EMAIL` environment variable to the email you'd like to become.  Look in `test_models.py` to see the emails for the Staff and Captain records that are part of the test data.
+
 ## Adding test data
 
 The dev server runs on a workstation and doesn't have the data from the production app.  So we put some example data into it so we can test changes in dev before we deploy them to production.
