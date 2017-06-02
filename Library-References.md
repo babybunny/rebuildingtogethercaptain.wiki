@@ -5,6 +5,11 @@ Links to reference material useful for understanding the libraries used to build
 ### Google App Engine Standard
 Python2.7 runtime
 
+### NDB 
+Interface to App Engine's datastore.
+
+[DB to NDB guide](https://cloud.google.com/appengine/docs/standard/python/ndb/db_to_ndb)
+
 ### Endpoints
 API service
 
