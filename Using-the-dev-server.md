@@ -112,4 +112,8 @@ https://cloud.google.com/endpoints/docs/frameworks/python/test-deploy
 
 A `dev_utilities.py` module to connect to the dev appserver and insert the test models in a single step. 
 
-Run it like this ```python dev_utilities.py```.
+Set PYTHONPATH environment variable first, per instructions ar https://cloud.google.com/appengine/docs/standard/python/tools/remoteapi
+
+Then run it like this 
+
+```python dev_utilities.py```.
