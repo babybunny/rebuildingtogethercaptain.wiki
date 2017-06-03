@@ -111,3 +111,5 @@ https://cloud.google.com/endpoints/docs/frameworks/python/test-deploy
 ## in progress
 
 A `dev_utilities.py` module to connect to the dev appserver and insert the test models in a single step. 
+
+Run it like this ```python dev_utilities.py```.
