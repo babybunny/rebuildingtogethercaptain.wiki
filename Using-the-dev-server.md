@@ -115,7 +115,9 @@ A `dev_utilities.py` module to connect to the dev appserver and insert the test 
 Set PYTHONPATH environment variable first, per instructions at https://cloud.google.com/appengine/docs/standard/python/tools/remoteapi
 
 For me, I added this to my `.bash_profile`: 
-'''export PYTHONPATH="/Users/babybunny/google-cloud-sdk/platform/google_appengine" '''
+```
+export PYTHONPATH="/Users/babybunny/google-cloud-sdk/platform/google_appengine" 
+```
 
 
 Then run it like this 
