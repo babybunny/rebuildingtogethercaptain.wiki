@@ -28,6 +28,10 @@ http://jinja.pocoo.org/docs/2.9/templates/#
 Lightweight Javascript MVC primitives
 http://backbonejs.org/
 
+### form validation
+Haven't tried it.  looks promising.
+https://github.com/thedersen/backbone.validation
+
 ### Underscore.js
 Minimalist Javascript utility library
 
