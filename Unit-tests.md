@@ -29,6 +29,58 @@ Configure it by editing the `nose2.cfg` file.  You may have to tell it where to 
 
 ## Writing tests
 
-There is a dir named `test` which is separate from the app with the idea that these test files don't need to be deployed to App Engine.  Create test files in there.
+There is a dir named `test` which is separate from the app with the idea that these test files don't need to be deployed to App Engine.  Create test files in there.  Read the docs on `unittest2` and `WebTest` for more detail.
+
+## Coverage
+
+Test coverage is a measurement of the number of lines of code that are exercised by tests.  It gives a sense of what code is not tested.  
+
+To get a coverage report, install the modules:
+
+```pip install coverage cov-core```
+
+Then run nose2 like this:
+
+```
+ash-3.2$ nose2 -v --with-coverage
+testHelp (default.test.test_app.WelcomeTest) ... ok
+testRoot (default.test.test_app.WelcomeTest) ... ok
+testRootXHeader (default.test.test_app.WelcomeTest) ... ok
+testRootXHeaderStaff (default.test.test_app.WelcomeTest) ... ok
+testOrder (default.test.test_ndb_models.OrderTest) ... ok
+testOrderUnicode (default.test.test_ndb_models.OrderTest) ... ok
+testCreate (default.test_models.ModelsTest) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.766s
+
+OK
+---------- coverage: platform darwin, python 2.7.9-final-0 -----------
+Name                      Stmts   Miss  Cover
+---------------------------------------------
+__init__.py                   0      0   100%
+dev_utilities.py             23     23     0%
+import_csv.py               102    102     0%
+main.py                      27      1    96%
+more_transform.py            15     15     0%
+rest/__init__.py           1405   1405     0%
+room/__init__.py              0      0   100%
+room/captain.py              26     21    19%
+room/common.py              123     67    46%
+room/ndb_models.py          624    194    69%
+room/order.py               416    416     0%
+room/scoreboard.py           69     69     0%
+room/staff.py               113     64    43%
+room/urls.py                  5      5     0%
+room/views.py               639    639     0%
+room/wsgi_service.py        178    178     0%
+test/__init__.py              0      0   100%
+test/test_app.py             26      0   100%
+test/test_models.py          37      5    86%
+test/test_ndb_models.py      18      0   100%
+test_models.py               45      0   100%
+---------------------------------------------
+TOTAL                      3891   3204    18%
+```
 
 
