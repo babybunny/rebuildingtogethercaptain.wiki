@@ -2,7 +2,7 @@
 
 The original architecture of ROOMS is a Django application running on Google App Engine, with some isolated client-side Javascript features. App Engine is a basically maintenance-free and I've spent only about one hour per year on operations (backups, reading notices), which is fantastic. One of the notices said that the python2.7 runtime is deprecated and will be disabled in May 2017 which leads to a cascading series of required changes to the architecture.
 
-ROOMS itself is working fairly well for RTP, and the workflow is good based on github issue tracking and version control. The data import system is OK. The layout of the datastore could be improved, it's too slow for large lists.
+ROOMS itself is working fairly well for RTP, and the development workflow is good based on github issue tracking and version control. Missing a good system for unit and functional tests. The data import system is OK. The layout of the datastore could be improved, it's too slow for large lists. The user interface is adequate. 
 
 ### Future directions
 
@@ -49,23 +49,29 @@ The main gap is the binding between data objects and HTML forms. The modern tech
 
 ## Re-architecture plan
 
-### Phase 1 - get onto python2.7 runtime
+### Phase 0 - get onto python2.7 runtime
 
 Eliminate `djangoforms`. Re-write datastore models from `db` to `ndb` interface. Create test data as we go. 
 
-Browser-side forms for editing data. Convert the djangoforms output to WTForms. Implement models and views in Backbone.js.  Implement a REST API to serve data objects to the browser, using Google Cloud Endpoints.
+Browser-side forms for editing data. Implement models and views in Backbone.js. A library like Backform.js for forms.
 
-Implement OAuth for authentication. We don't want to have two auth mechanisms at the same time because people will get into weird states like being signed in with different accounts or getting signed out of only one.
+Implement a REST API to serve data objects to the browser, using Google Protocol RPC (like Google Cloud Endpoints for example).
 
-Upgrade to Django 1.2.
+Convert from Django URL routing to webapp2 routes. Convert from Django HTTP handling to webapp2. Convert to jinja2 templates. Drop Django.
 
 Use gcloud to deploy instead of the old App Engine Launcher.
 
-### Phase 2 - simplify
+### Phase 1 - simplify
 
 Scan for unused features and drop them. I have the feeling that Scoreboard and email updates are not used. Look at logs.
 
-Convert from Django URL routing to webapp2 routes. Convert from Django HTTP handling to webapp2. Convert to jinja2 templates. Drop Django.
+### Phase 2 - modernize
+
+Implement OAuth for authentication. We don't want to have two auth mechanisms at the same time because people will get into weird states like being signed in with different accounts or getting signed out of only one. Maybe we can avoid OAuth if we don't use Endpoints.
+
+Search would be very helpful.
+
+Re-architect the datastore with proper keys and ancestors. Enforce unique fields and clean up broken records.
 
 ### Phase 3 - integrate inventory management
 
