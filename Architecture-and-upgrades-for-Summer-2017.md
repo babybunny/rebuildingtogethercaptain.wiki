@@ -71,7 +71,7 @@ Implement OAuth for authentication. We don't want to have two auth mechanisms at
 
 Search would be very helpful.
 
-Re-architect the datastore with proper keys and ancestors. Enforce unique fields and clean up broken records.
+Re-architect the datastore with proper keys and ancestors (program should be a root ancestor). Enforce unique fields and clean up broken records.
 
 ### Phase 3 - integrate inventory management
 
