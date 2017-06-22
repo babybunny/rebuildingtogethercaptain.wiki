@@ -1,5 +1,28 @@
 Instructions for using the Google App Engine development server with ROOMS. 
 
+## service branch
+
+This helpful script starts the dev_appserver on port 8080 (which is cloud-shell friendly) and puts some test data in it.  The test data is from `test/test_models.py`. Log in with one of the email addresses from a Staff or Captain record in test_models.
+
+```
+$ ./dev_server.sh
+INFO     2017-06-22 23:19:30,639 devappserver2.py:116] Skipping SDK update check.
+INFO     2017-06-22 23:19:30,688 api_server.py:297] Starting API server at: http://0.0.0.0:8082
+INFO     2017-06-22 23:19:30,742 dispatcher.py:209] Starting module "default" running at: http://0.0.0.0:8080
+INFO     2017-06-22 23:19:30,745 admin_server.py:116] Starting admin server at: http://0.0.0.0:8081
+localhost:8082
+ERROR    2017-06-22 23:19:36,041 api_server.py:181] Received a request without request_id: service_name: "datastore_v3"
+method: "RunQuery"
+request: "\n!dev~rebuildingtogethercaptain-hrd\200\001\n\250\001\001\270\001\n"
+ERROR    2017-06-22 23:19:36,253 api_server.py:181] Received a request without request_id: service_name: "datastore_v3"
+method: "Put"
+```
+
+http://localhost:8080/ should serve the welcome page.
+
+
+## endpoints branch
+
 This applies to the endpoints branch.  The master branch doesn't work with `dev_appserver.py` because it relies on python2.5 runtime, which is deprecated.  Which is why we need to re-write the application to python2.7 runtime.
 
 This is pretty normal. See docs [Using the Local Development Server](https://cloud.google.com/appengine/docs/standard/python/tools/using-local-server).  
