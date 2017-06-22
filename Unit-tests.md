@@ -1,5 +1,12 @@
 ## Set up
 
+Create a `virtualenv` for local packages.  You want to install the test packages somewhere local, outside the system tree.  This will mean they are reliable and your tests won't break because of unrelated changes to your system's python environment.
+
+```
+~/rebuildingtogethercaptain$ virtualenv --system-site-packages ./virtualenv
+~/rebuildingtogethercaptain$ source virtualenv/bin/activate
+```
+
 Install several unit test framework packages for Python.
 
 ```pip install unittest2 nose2 nose2-gae WebTest```
