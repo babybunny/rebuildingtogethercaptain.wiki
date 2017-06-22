@@ -1,6 +1,17 @@
-Instructions for using the Google App Engine development server with ROOMS. 
+****Instructions for using the Google App Engine development server with ROOMS. 
 
 ## service branch
+
+Set up your PYTHONPATH.
+
+```
+# Mac OS
+export PYTHONPATH="/Users/babybunny/google-cloud-sdk/platform/google_appengine" 
+
+# Cloud shell
+export PYTHONPATH="/google/google-cloud-sdk/platform/google_appengine" 
+```
+
 
 This helpful script starts the dev_appserver on port 8080 (which is cloud-shell friendly) and puts some test data in it.  The test data is from `test/test_models.py`. Log in with one of the email addresses from a Staff or Captain record in test_models.
 
