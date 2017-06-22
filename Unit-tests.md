@@ -21,7 +21,13 @@ Install several unit test framework packages for Python.
 
 ## Running tests
 
-From the project's root dir, run `nose2`.  It will find tests and run them. 
+First, whenever you create a new login shell you'll need to activate your virtualenv (see above).
+
+```
+~/rebuildingtogethercaptain$ source virtualenv/bin/activate
+```
+
+To run tests, from the project's root dir, run `nose2`.  It will find tests and run them. Do this during development and before a commit.
 
 ```
 $ nose2
