@@ -30,8 +30,7 @@ Set up browser application's JavaScript and CSS dependencies.
 Hack the cloud SDK so it can find `six` module.  Do this wherever your SDK is installed.
 
 ```
-~/rebuildingtogethercaptain$ cd /google/google-cloud-sdk/platform/google_appengine/lib/
-/google/google-cloud-sdk/platform/google_appengine/lib$ sudo ln -s six six-1.9.0
+~/rebuildingtogethercaptain$ cd /google/google-cloud-sdk/platform/google_appengine/lib/ && sudo ln -s six six-1.9.0
 ```
 
 Run the sev server!
