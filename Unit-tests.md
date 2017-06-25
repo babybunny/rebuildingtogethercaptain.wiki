@@ -19,6 +19,32 @@ Install several unit test framework packages for Python.
 
 [WebTest](http://docs.pylonsproject.org/projects/webtest/en/latest/webtest.html) is for functional testing of a WSGI app like our server apps.  It can execute a WSGI handler without running a server and issuing a real HTTP request.
 
+### Create config
+
+Put a nose2.cfg file in the root of your working area.  This file is system-specific so it's not part of the repo.
+
+Here's a sample nose2.cfg file.  Be sure to fix the path to the SDK (lib-root in the nose2-gae section).
+
+```
+[unittest]
+code-directories = .
+plugins = nose2gae
+          nose2.plugins.mp
+
+[nose2-gae]
+always-on = True
+lib-root = ../../google-cloud-sdk/platform/google_appengine/
+skip-image-stub = True
+without-sandbox = True
+testbed-env = ROOMS_DEV_SIGNIN_EMAIL="rebuildingtogether.nobody@gmail.com"
+
+[coverage]
+coverage-report = term-missing
+
+[multiprocess]
+processes = 2
+```
+
 ## Running tests
 
 First, whenever you create a new login shell you'll need to activate your virtualenv (see above).
