@@ -122,4 +122,11 @@ test_models.py               45      0   100%
 TOTAL                      3891   3204    18%
 ```
 
+## Profiling
 
+To see what's taking so long, use the profiler. 
+
+```
+luke-stones-macbook-pro:default babybunny$ nose2 --plugin nose2.plugins.prof -P test.test_wsgi_service.CustomApiTest &> /tmp/testprof
+luke-stones-macbook-pro:default babybunny$ less /tmp/testprof
+```
