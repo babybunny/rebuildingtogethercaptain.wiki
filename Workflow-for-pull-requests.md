@@ -72,16 +72,15 @@ Once everything looks good we want to submit a pull request.
 
 ### Submit a pull request.
 
-Deploy your version to the endpoints branch with the following command:
+**1.**  Deploy your version to the endpoints branch with the following command:
 
     $ gcloud app deploy --no-promote --version issue216 app.yaml
 
-Make note of your 'target url' which prints out in your terminal.  
-It will look something like https://issue216-dot-rebuildingtogethercaptain-hrd.appspot.com/   
+Make note of your 'target url' which prints out in your terminal.  It will look something like https://issue216-dot-rebuildingtogethercaptain-hrd.appspot.com/   
 
 
 
-### Push your local branch to *github* remote branch for review.
+**2.**  Push your local branch to *github* remote branch for review.
 
 
 ```
@@ -92,27 +91,23 @@ nothing to commit, working tree clean
 $ git push origin issue216
 ```
     
-**Go to:** [rebuildingtogethercaptain-pull-request-section](https://github.com/babybunny/rebuildingtogethercaptain/pulls)
+**3.** Go to: [rebuildingtogethercaptain-pull-request-section](https://github.com/babybunny/rebuildingtogethercaptain/pulls)
 
 
-**Click:** New pull request
+**4.**  Click button:  *New pull request*
 
 
-In the drop-down select which branch you want to compare. 
+**5.**  In the drop-down on the left select the *service* branch.  In the drop-down on the right select the branch you want to compare to the service branch.  
+
+In this example, I want to compare issue216 to the service branch.  
 
     base: service ... compare: issue216
 
 
-GitHub takes our branch name and automatically generates a pull request title.
-
-       <issue216>/<title_of_pull_request>
+**6.**  Include your 'test url' in the comment section. 
 
 
 
-Paste your 'test url' in the comment section. 
-
-
-
-**Click:** Create pull request
+**7.**  Click button: *Create pull request*
     
      
