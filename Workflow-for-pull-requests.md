@@ -17,7 +17,7 @@ Make note of the target url that prints out in your terminal.
 
 #### 2.  Push your local branch to GitHub for review.
 
-In this example, I am pushing my local branch issue216, to GitHub.
+In this example, I am pushing my local branch, issue216 to GitHub.
 ```
 $ git status
   On branch issue216
