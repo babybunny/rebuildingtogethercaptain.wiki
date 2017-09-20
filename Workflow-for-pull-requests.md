@@ -44,9 +44,7 @@ Always select master as the base branch. *- The branch we want our changes to be
 
 #### 6.  Comment Section.
 
-In the comment section, include the `target url` you made note of in step 1.
-
-This will allow the reviewer to see the effect of the changes.
+Include the target url from step 1 in the comment section.  This allows the developer to see the effect of the changes while reviewing your code.
 
 
 #### 7.  Click: `Create pull request`
