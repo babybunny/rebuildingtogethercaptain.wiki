@@ -27,18 +27,18 @@ $ git push origin issue216
 ```
 
  
-##### 3.  Go to GitHub: [rebuildingtogethercaptain-pull-request-section](https://github.com/babybunny/rebuildingtogethercaptain/pulls)
+#### 3.  Go to GitHub: [rebuildingtogethercaptain-pull-request-section](https://github.com/babybunny/rebuildingtogethercaptain/pulls)
 
 
-##### 4.  Click:  `New pull request`
+#### 4.  Click:  `New pull request`
 
  
 #### 5. In the drop-down select the branches you want to compare.
 
 
-  _*master should always be your base branch_   
+Always select master as the base branch. *- The branch we want our changes to be compared against.*   
 
-  **base:** `master` ... **compare:** `<my_issue_branch>`
+#####  base: `master` ... compare: `<my_issue_branch>`
       
 
 
@@ -49,4 +49,4 @@ In the comment section, include the `target url` you made note of in step 1.
 This will allow the reviewer to see the effect of the changes.
 
 
-##### 7.  Click: `Create pull request`
+#### 7.  Click: `Create pull request`
