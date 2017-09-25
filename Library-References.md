@@ -43,3 +43,19 @@ Minimalist Javascript utility library
 Javascript module loader
 http://requirejs.org/docs/api.html
 
+[Example Backbone app using requirejs](https://github.com/tastejs/todomvc/tree/gh-pages/examples/backbone_require)
+
+## Unit testing
+
+### Python
+
+[nose2](http://nose2.readthedocs.io/en/latest/configuration.html) is the unit test framework. 
+
+[nose2-gae](https://github.com/udacity/nose2-gae) is a nose2 plugin which allows tests to run within the [App Engine test environment](https://cloud.google.com/appengine/docs/standard/python/tools/localunittesting).
+
+### Javascript
+
+There are a few tests using mocha and chai.  There is a development server stub which just serves static files from appropriate dirs.
+
+
+
