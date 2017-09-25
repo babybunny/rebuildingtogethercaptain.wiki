@@ -15,9 +15,9 @@ Here's a suitable .git config that works on Google Cloud Shell:
 [branch "master"]
         remote = origin
         merge = refs/heads/master
-[branch "endpoints"]
+[branch "service"]
         remote = origin
-        merge = refs/heads/endpoints
+        merge = refs/heads/service
 ```
 
 ### Tracking issues and branches
@@ -31,14 +31,14 @@ Create an issue and it will automatically get an ID.
 
 In this example it's 216 and our branch and version will be `issue216`.
 
-Start on the master branch, nothing pending.
+Start on the service branch, nothing pending.
 
 ```
-$ git co master
+$ git co service
 $ git pull
 $ git status
-On branch master
-Your branch is up-to-date with 'gh/master'.
+On branch service
+Your branch is up-to-date with 'gh/service'.
 nothing to commit, working directory clean
 ```
 
@@ -88,15 +88,15 @@ After a few seconds your code will be serving on the main site.
 
 ### Push your changes to the repo
 
-Merge the issue216 branch, merge back into master branch. 
+Merge the issue216 branch, merge back into service branch. 
 
 ```
-$ git co master
+$ git co service
 $ git pull 
 $ git merge issue216
 ```
 
-Enter a simple message like : "merging issue 216"
+Enter a simple message like : "merging issue 216".  It's useful to have the issue ID in the commit message.
 
 Send to the github server. 
 
