@@ -1,4 +1,4 @@
-****Instructions for using the Google App Engine development server with ROOMS. 
+_Note: this page is largely out of date._
 
 ## service branch
 
@@ -32,9 +32,8 @@ method: "Put"
 http://localhost:8080/ should serve the welcome page.
 
 
-## endpoints branch
-
-This applies to the endpoints branch.  The master branch doesn't work with `dev_appserver.py` because it relies on python2.5 runtime, which is deprecated.  Which is why we need to re-write the application to python2.7 runtime.
+## service branch
+This applies to the git branch called 'service'.  The 'master' branch doesn't work with `dev_appserver.py` because it relies on python2.5 runtime, which is deprecated.  Which is why we need to re-write the application to python2.7 runtime.
 
 This is pretty normal. See docs [Using the Local Development Server](https://cloud.google.com/appengine/docs/standard/python/tools/using-local-server).  
 
