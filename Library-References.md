@@ -10,9 +10,13 @@ Interface to App Engine's datastore.
 
 [DB to NDB guide](https://cloud.google.com/appengine/docs/standard/python/ndb/db_to_ndb)
 
-### Endpoints
-API service
+### API framework
 
+The API is implemented using Google Protocol RPC to define the messages and service methods. 
+
+[Google Protocol RPC library overview](https://cloud.google.com/appengine/docs/standard/python/tools/protorpc/)
+
+[WSGI service in App Engine](https://cloud.google.com/appengine/docs/standard/python/tools/protorpc/wsgi)
 
 ### webapp2 
 Lightweight WSGI web application toolkit
@@ -28,9 +32,9 @@ http://jinja.pocoo.org/docs/2.9/templates/#
 Lightweight Javascript MVC primitives
 http://backbonejs.org/
 
-### form validation
-Haven't tried it.  looks promising.
-https://github.com/thedersen/backbone.validation
+### forms
+Backform is a small library which implements HTML forms bound to Backbone models.
+https://amiliaapp.github.io/backform/
 
 ### Underscore.js
 Minimalist Javascript utility library
