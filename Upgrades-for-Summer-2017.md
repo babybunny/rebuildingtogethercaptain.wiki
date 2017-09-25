@@ -1,3 +1,6 @@
+
+_Note: This is of historical interest only, it doesn't describe the current state of the application._
+
 ## The Situation
 
 The original architecture of ROOMS is a Django application running on Google App Engine, with some isolated client-side Javascript features. App Engine is a basically maintenance-free and I've spent only about one hour per year on operations (backups, reading notices), which is fantastic. One of the notices said that the python2.7 runtime is deprecated and will be disabled in May 2017 which leads to a cascading series of required changes to the architecture.
