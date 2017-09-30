@@ -16,3 +16,11 @@ There are a few kinds of pages:
 
 If you visit a page with a form for entering data, you get a minimal page from the server which loads the Javascript app, which then reads and writes object data using the API.
 
+The request flow for a simple (read-only) page is:
+* hostname of HTTP request is used to select App Engine module and version
+* path from HTTP request is mapped to a handler in app.yaml
+* most paths are handled by main.py's app which is a webapp2 WSGI app.  The routes are in main.py.
+* many of the WSGI handlers are in staff.py, these are authenticated in a base class
+* these tend to end with a call to common.Respond, this includes the server-side template name.
+* the server-side template is rendered with Jinja
+
