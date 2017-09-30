@@ -24,3 +24,10 @@ The request flow for a simple (read-only) page is:
 * these tend to end with a call to common.Respond, this includes the server-side template name.
 * the server-side template is rendered with Jinja
 
+The flow is more complex for a form page:
+* in the server-side template you'll see a script tag with a `data-main` that loads the app via `require.js`
+* this invokes `routes.js` which will load the correct model and view JS class
+* the view looks for a well-known DOM element and renders into it
+* any data needed is fetched via an overridden Backbone.sync() method which makes the AJAX call compatible with the conventions of the protorpc API in wsgi_service.py.
+
+ 
