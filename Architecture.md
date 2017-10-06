@@ -28,6 +28,6 @@ The flow is more complex for a form page:
 * in the server-side template you'll see a script tag with a `data-main` that loads the app via `require.js`
 * this invokes `routes.js` which will load the correct model and view JS class
 * the view looks for a well-known DOM element and renders into it
-* any data needed is fetched via an overridden Backbone.sync() method which makes the AJAX call compatible with the conventions of the protorpc API in wsgi_service.py.
+* any data needed is fetched via an overridden Backbone.sync() method which makes the AJAX call compatible with the conventions of the protorpc-based APIs in *_api.py.
 
  
