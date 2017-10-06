@@ -46,9 +46,6 @@ Make a new branch.
 
     $ git co -b issue216   
 
-Set version in app.yaml to "issue216"
-
-    version: issue216
 
 Make some changes to the code.
 
@@ -67,9 +64,10 @@ $ npm run-script grunt
 
 Deploy using GAE Launcher local app (Use "Control > Clear deployment credentials" if you get a 403 error) or `gcloud app deploy`.  Deploying the master branch doesn't work from gcloud because it's in python2.5 and needs to be upgraded to python2.7. Using `dev_appserver.py`  with the main branch doesn't work because it requires a bunch of stuff to be installed locally (like Django at least).  The endpoints branch can be deployed by either method, and can also be tested locally with `dev_appserver.py`.  Here's the command to deploy the endpoints branch:
 
-    $ gcloud app deploy --no-promote --version issue216 app.yaml
+    $ gcloud app deploy --no-promote --version issue216 gae/app.yaml
 
-Test at the version-specific URL.  You'll have to edit the "issue216" part to match your issue.  This part matches the version number you put in `app.yaml`.
+Test at the version-specific URL.  You'll have to edit the "issue216" part to match your issue.  This part matches the version number on the gcloud command line.
+
 https://issue216-dot-rebuildingtogethercaptain-hrd.appspot.com/
 
 You can compare with the default version at https://rebuildingtogethercaptain.appspot.com
@@ -80,7 +78,10 @@ Repeat as desired.  Change, deploy, commit.
 
 Once everything looks good we want to share with the world.
 
-### Migrate traffic to the new version using the console:
+### Migrate traffic to the new version using the console
+
+You can switch traffic to the new version automatically in the deploy step by using the `gcloud app deploy ...` command without the `--no-promote` flag.  Or you can use the console:
+
 https://console.cloud.google.com/appengine/versions?project=rebuildingtogethercaptain-hrd&moduleId=default
 
 Click the check box next to your version and then click "Migrate Traffic" at the top of the page.  
