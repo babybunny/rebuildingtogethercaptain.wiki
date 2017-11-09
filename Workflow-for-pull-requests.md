@@ -1,9 +1,9 @@
 ### Pull request workflow
 
-In this example our issue is 216 and our branch and version will be `issue216`.
+In this example our issue is 216 and our branch and version will be issue216.
 
 
-First push the issue216 branch to github.
+First push issue216 branch to github.
 ```
 $ git status
   On branch issue216
@@ -40,4 +40,4 @@ $ git push origin issue216
 
 2.  Select your pull request which should be at the top of the list.
 
-3.  To request a review from a suggested person, in the right sidebar under `` Reviewers`, click `Request`.
+3.  To request a review from a suggested person, in the right sidebar under ` Reviewers`, click `Request`.
