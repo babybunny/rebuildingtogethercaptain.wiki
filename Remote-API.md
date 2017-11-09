@@ -1,4 +1,4 @@
-The remote API is a way to access the App Engine runtime from a remote client, like your workstation. It's useful for doing one-off tasks like changing a few datastore entities or uploading data.
+The remote API is a way to access the App Engine runtime from a remote client, like your workstation. It's useful for doing one-off tasks like changing a few datastore entities or uploading data. You can connect to the production app, or to your development server.
 
 See the [documentation](https://cloud.google.com/appengine/docs/standard/python/tools/remoteapi).
 
@@ -20,6 +20,10 @@ Find the location of the `remote_api_shell.py` file in your Google App Engine SD
 `/Users/babybunny/google-cloud-sdk/platform/google_appengine/remote_api_shell.py`
 
 ## Ad-hoc session
+
+Here we use `rebuildingtogethercaptain-hrd.appspot.com` as the server name, so we're using production.
+
+Connect to your local development server using `localhost:8082` or whatever you have set up as the API port.
 
 ```
 bash-3.2$ /Users/babybunny/google-cloud-sdk/platform/google_appengine/remote_api_shell.py -s rebuildingtogethercaptain-hrd.appspot.com

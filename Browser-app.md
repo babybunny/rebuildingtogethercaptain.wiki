@@ -15,8 +15,3 @@ Edit package.json
 
     npm start
 
-## Docs
-
-# Backbone
-
-http://backbonejs.org/
