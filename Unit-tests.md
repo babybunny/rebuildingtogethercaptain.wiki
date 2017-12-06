@@ -1,3 +1,13 @@
+# Automated tests
+
+We set up CircleCI to run all the tests every time a branch is pushed to github.  Luke can see the status at:
+
+https://circleci.com/gh/babybunny/rebuildingtogethercaptain
+
+... but you may need to log in to Circleci.com and follow the project, too.
+
+# Manually running tests
+
 ## Set up
 
 Create a `virtualenv` for local packages.  You want to install the test packages somewhere local, outside the system tree.  This will mean they are reliable and your tests won't break because of unrelated changes to your system's python environment.
