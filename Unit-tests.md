@@ -10,6 +10,8 @@ https://circleci.com/gh/babybunny/rebuildingtogethercaptain
 
 ## Set up
 
+A recent page for simple dev setup can be found at: https://github.com/babybunny/rebuildingtogethercaptain/blob/service/README.md
+
 Create a `virtualenv` for local packages.  You want to install the test packages somewhere local, outside the system tree.  This will mean they are reliable and your tests won't break because of unrelated changes to your system's python environment.
 
 ```
