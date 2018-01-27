@@ -45,6 +45,7 @@ plugins = nose2gae
 
 [nose2-gae]
 always-on = True
+application = gae
 lib-root = ../../google-cloud-sdk/platform/google_appengine/
 skip-image-stub = True
 without-sandbox = True
