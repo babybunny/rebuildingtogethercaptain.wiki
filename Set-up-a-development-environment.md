@@ -18,7 +18,7 @@ New python executable in /home/babybunny/rebuildingtogethercaptain/virtualenv/bi
 Installing setuptools, pip, wheel...done.
 ~/rebuildingtogethercaptain$ cat > virtualenv/lib/python2.7/site-packages/google-sdk.pth
 /google/google-cloud-sdk/platform/google_appengine
-~/rebuildingtogethercaptain$ . virtualenv/bin/activate.sh
+~/rebuildingtogethercaptain$ . virtualenv/bin/activate
 ~/rebuildingtogethercaptain$ pip install -r requirements.txt
 ```
 
