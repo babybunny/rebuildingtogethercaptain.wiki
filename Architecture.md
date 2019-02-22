@@ -36,7 +36,7 @@ The flow is more complex for a form page:
  
 "Protorpc Message" - the form of an object passed over the APIs. The definitions are in `protorpc_messages.py` or other API files like `custom_api.py`.  These are subclasses of `protorpc.messages.Message` because we are using the [WSGI Service Library](https://cloud.google.com/appengine/docs/standard/python/tools/protorpc/wsgi) as the implementation of the API. These serialize to JSON for clients to consume.
 
-"Backbone Model" - the form of an object in the client-side Backbone.js application. The definitions are in `gae/js/app/models/` and they don't have much detail because the form is based on the JSON returned by the API, as specified by the Protorpc Message.
+"Backbone Model" - the form of an object in the client-side Backbone.js application. The definitions are in `gae/js/app/models/` and they don't have much detail because the form is based on the JSON returned by the API, as specified by the Protorpc Message.  This is where you can set client-side defaults for missing fields and do client-side validation. 
 
 
 
