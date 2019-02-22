@@ -30,4 +30,6 @@ The flow is more complex for a form page:
 * the view looks for a well-known DOM element and renders into it
 * any data needed is fetched via an overridden Backbone.sync() method which makes the AJAX call compatible with the conventions of the protorpc-based APIs in *_api.py.
 
+## Common data structures and terminology
  
+"Model" - the form of an object stored in the datastore.  The definitions are in `ndb_models.py`.   
