@@ -32,7 +32,11 @@ The flow is more complex for a form page:
 
 ## Common data structures and terminology
  
-"Model" - the form of an object stored in the datastore.  The definitions are in `ndb_models.py`. These are subclasses of `google.appengine.ext.ndb.Model` because we are storing in AppEngine's Datastore using the NDB interface. They often have helper methods for convenience or for implementation of datastore-specific stuff like managing datastore keys. Model is used throughout the server code, both in rendering HTML and in APIs. 
+"NDB Model" - the form of an object stored in the datastore. The definitions are in `ndb_models.py`. These are subclasses of `google.appengine.ext.ndb.Model` because we are storing in AppEngine's Datastore using the NDB interface. They often have helper methods for convenience or for implementation of datastore-specific stuff like managing datastore keys. Model is used throughout the server code, both in rendering HTML and in APIs. 
  
-"Message" - the form of an object passed over the APIs. The definitions are in `protorpc_messages.py` or other API files like `custom_api.py`.  These are subclasses of `protorpc.messages.Message` because we are using the [WSGI Service Library](https://cloud.google.com/appengine/docs/standard/python/tools/protorpc/wsgi) as the implementation of the API. 
+"Protorpc Message" - the form of an object passed over the APIs. The definitions are in `protorpc_messages.py` or other API files like `custom_api.py`.  These are subclasses of `protorpc.messages.Message` because we are using the [WSGI Service Library](https://cloud.google.com/appengine/docs/standard/python/tools/protorpc/wsgi) as the implementation of the API. These serialize to JSON for clients to consume.
+
+"Backbone Model" - the form of an object in the client-side Backbone.js application. The definitions are in `gae/js/app/models/` and they don't have much detail because the form is based on the JSON returned by the API, as specified by the Protorpc Message.
+
+
 
