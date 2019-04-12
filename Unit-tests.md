@@ -77,6 +77,16 @@ Ran 2 tests in 0.968s
 OK
 ```
 
+To run a single test module or single test, specify it as a python object.  See [Using nose2 docs](https://nose2.readthedocs.io/en/latest/usage.html) for more. 
+```
+$ nose2 test.test_captain
+.
+----------------------------------------------------------------------
+Ran 1 test in 5.974s
+
+OK
+```
+
 Configure it by editing the `nose2.cfg` file.  You may have to tell it where to find the `google_appengine` library.
 
 ## Writing tests
