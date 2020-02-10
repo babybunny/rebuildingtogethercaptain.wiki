@@ -26,7 +26,7 @@ Here we use `rebuildingtogethercaptain-hrd.appspot.com` as the server name, so w
 Connect to your local development server using `localhost:8082` or whatever you have set up as the API port.
 
 ```
-bash-3.2$ /Users/babybunny/google-cloud-sdk/platform/google_appengine/remote_api_shell.py -s rebuildingtogethercaptain-hrd.appspot.com
+bash-3.2$ /Users/babybunny/google-cloud-sdk/platform/google_appengine/remote_api_shell.py --secure -s rebuildingtogethercaptain-hrd.appspot.com
 App Engine remote_api shell
 Python 2.7.9 (v2.7.9:648dcafa7e5f, Dec 10 2014, 10:10:46) 
 [GCC 4.2.1 (Apple Inc. build 5666) (dot 3)]
